@@ -1,0 +1,19 @@
+Win95OS-Paketquelle - Inhalt (nur zum Lesen; massgeblich sind KATALOG.DAT und KATALOG.SIG)
+
+FAHRZEUG.PKG  (Paket, 77671 Bytes, Stand 2026-12-23)
+  Name: Fahrzeug 3D   Version: 1.0   Hersteller: Win95OS
+  3D-Weichkoerper-Fahrphysik im Stil von BeamNG.drive
+  Rechte: Keine (eigener Datenordner fuer Rekorde)
+  SHA-256: f7238665fd6c38d4cbf93cc01d89fe8ef8ff2e2370158e99ac37a02504d8faaf
+
+REMOTE.PKG  (Paket, 52559 Bytes, Stand 2026-12-23)
+  Name: Remote Desktop   Version: 1.0   Hersteller: Win95OS
+  Fernzugriff auf andere Rechner per VNC
+  Rechte: Netzwerk, Dateien
+  SHA-256: f6c57bda87ea10da62dcf669ab85fe77e816e7af4f1bb0976f13143f7cb03d8e
+
+VM.PKG  (Paket, 300794 Bytes, Stand 2026-12-23)
+  Name: Virtuelle Maschine   Version: 0.1   Hersteller: Win95OS
+  Software-PC fuer DOS und Boot-Disketten (Real Mode)
+  Rechte: Dateien
+  SHA-256: 10004c2fdc6f9c5518267aafd22b20122f655d89cbd493bb7c38efa1a9081930

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Win95OS bugs and questions / Fehler und Fragen zu Win95OS"
+    url: https://github.com/95projects/WIN95OS/issues
+    about: "Problems with Win95OS itself go to the main repository. / Probleme mit Win95OS selbst gehören ins Hauptrepository."

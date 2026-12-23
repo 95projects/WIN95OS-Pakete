@@ -1,0 +1,105 @@
+name: "Suggest a program / Programm vorschlagen"
+description: "Suggest a Win95OS program for this package source. / Ein Win95OS-Programm für diese Paketquelle vorschlagen."
+title: "[Program / Programm]: "
+labels: ["paket-vorschlag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **English:** Programs in this source are built from their source code by the maintainer and then signed. Please do not attach ready-made .PKG or .ELF files. There is no guarantee that a suggestion is taken up.
+
+        **Deutsch:** Programme in dieser Quelle werden vom Betreuer aus dem Quellcode gebaut und dann signiert. Bitte keine fertigen .PKG- oder .ELF-Dateien anhängen. Es gibt keine Garantie, dass ein Vorschlag übernommen wird.
+
+        Build your program with / Programm bauen mit: [programm-sdk](https://github.com/95projects/WIN95OS/tree/main/programm-sdk)
+
+  - type: input
+    id: name
+    attributes:
+      label: "Program name / Programmname"
+      description: "As shown in Win95OS. / Wie es in Win95OS angezeigt wird."
+    validations:
+      required: true
+
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: "Description / Beschreibung"
+      description: "What does the program do? / Was macht das Programm?"
+    validations:
+      required: true
+
+  - type: input
+    id: quellcode
+    attributes:
+      label: "Source code / Quellcode"
+      description: "Link to the public repository. / Link zum öffentlichen Repository."
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Version (tag or commit) / Version (Tag oder Commit)"
+      description: "Exactly the state that should be built. / Genau der Stand, der gebaut werden soll."
+      placeholder: "v1.0 / a1b2c3d"
+    validations:
+      required: true
+
+  - type: input
+    id: lizenz
+    attributes:
+      label: "License / Lizenz"
+      description: "Must allow redistribution. / Muss die Weitergabe erlauben."
+      placeholder: "MPL-2.0, MIT, GPL-3.0, ..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: art
+    attributes:
+      label: "Type / Art"
+      options:
+        - "Package to install (.PKG) / Paket zum Installieren (.PKG)"
+        - "Portable program (.ELF) / Portables Programm (.ELF)"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: rechte
+    attributes:
+      label: "Rights the program needs / Rechte, die das Programm braucht"
+      description: "Only for packages (.PKG). / Nur bei Paketen (.PKG)."
+      options:
+        - label: "Files / Dateien"
+        - label: "Network / Netzwerk"
+        - label: "Microphone / Mikrofon"
+        - label: "Camera / Kamera"
+
+  - type: textarea
+    id: bauen
+    attributes:
+      label: "How to build / So wird gebaut"
+      description: "Commands, if different from `make paket` in the programm-sdk. / Befehle, falls anders als `make paket` im programm-sdk."
+      render: shell
+
+  - type: input
+    id: getestet
+    attributes:
+      label: "Tested with / Getestet mit"
+      description: "Win95OS version, QEMU or real hardware. / Win95OS-Version, QEMU oder echte Hardware."
+      placeholder: "Win95OS v0.3.0, real hardware / echte Hardware"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: bestaetigung
+    attributes:
+      label: "Confirmation / Bestätigung"
+      options:
+        - label: "I wrote this program or I am allowed to suggest it for redistribution. / Ich habe das Programm geschrieben oder darf es zur Weitergabe vorschlagen."
+          required: true
+        - label: "The program contains no hidden functions and collects no data without the user knowing. / Das Programm enthält keine versteckten Funktionen und sammelt keine Daten ohne Wissen des Nutzers."
+          required: true
+        - label: "I understand that there is no guarantee that the program is taken up. / Mir ist klar, dass es keine Garantie gibt, dass das Programm übernommen wird."
+          required: true
