@@ -1,73 +1,73 @@
 Win95OS-Paketquelle - Inhalt (nur zum Lesen; massgeblich sind KATALOG.DAT und KATALOG.SIG)
 
-2048.ELF  (portables Programm, 96720 Bytes, Stand 2026-12-25)
-  SHA-256: b95621a1e9e42b9ac782748120003a80cc1591da7ffd9905b854a31ea2027d1d
+2048.ELF  (portables Programm, 96808 Bytes, Stand 2026-12-26)
+  SHA-256: 5248150e1eaf579d708b2d4ee17d3c7b55edd06199e349c4618fd1a29bb5efb3
 
-AMEISEN.ELF  (portables Programm, 143696 Bytes, Stand 2026-12-25)
-  SHA-256: 07d0baafef9e8d9b419d7012a19c1034c428198d7df64d29db63a73b34b52371
+AMEISEN.ELF  (portables Programm, 143776 Bytes, Stand 2026-12-26)
+  SHA-256: 38960629769b346b0ca09d958539abb54004e419cd71c6059479ba95dbaf8d2a
 
-ARCHIV.ELF  (portables Programm, 195232 Bytes, Stand 2026-12-25)
-  SHA-256: 3738dfb562786bd5ef306faa57bcd138338bf467c4e3e7e66e1da7ecbb6d6b4a
+ARCHIV.ELF  (portables Programm, 195312 Bytes, Stand 2026-12-26)
+  SHA-256: a4d39bd92dc6d60b81d4327052b4e8b877628e6c7b63696d422a071204c47108
 
-BEISPIEL.PKG  (Paket, 67838 Bytes, Stand 2026-12-25)
+BEISPIEL.PKG  (Paket, 67967 Bytes, Stand 2026-12-26)
   Name: Beispielpaket   Version: 0.1   Hersteller: Win95OS
   Zwei Beispielprogramme, .HLO-Dateien oeffnen Hello
   Rechte: Keine
-  SHA-256: ed8cfd21a3c4545069300aa3f256581bf594b1f5d6e9a2f018b8cacdfb62d546
+  SHA-256: 20f55dd918445be9cb245c01b46fb13ca37b6fecc9804c37c0cf9a3c4ab7d208
 
-BILD.ELF  (portables Programm, 153712 Bytes, Stand 2026-12-25)
-  SHA-256: 4d36282e2ef367615ec193f679fe39071a51b857cff1be9285b2cfee1400aba3
+BILD.ELF  (portables Programm, 153792 Bytes, Stand 2026-12-26)
+  SHA-256: b0471fa6ab68ae862c89aaf033022312dc30b426fb7ea4aad7f97b8b547e3db3
 
-BLOCKDASH.ELF  (portables Programm, 116224 Bytes, Stand 2026-12-25)
-  SHA-256: 0a0fc64f44e08d3a6ab4bae382988a46ba35f268aa90975dfaab57aa5162df72
+BLOCKDASH.ELF  (portables Programm, 120408 Bytes, Stand 2026-12-26)
+  SHA-256: 1668b6027f42dfab2afc2f1fd591668b10d9ff81fafacd31bb9be70bca556ea9
 
-BREAKOUT.ELF  (portables Programm, 96968 Bytes, Stand 2026-12-25)
-  SHA-256: bd7733f2e8689a0fa04b8e94f493525339893156e2c6874c2b79a8c9bfd96045
+BREAKOUT.ELF  (portables Programm, 97056 Bytes, Stand 2026-12-26)
+  SHA-256: 6df26c128dcb7e5123bf31ea7554738f9a0566c58441cae48f36401c499ead2e
 
-CAD.ELF  (portables Programm, 198480 Bytes, Stand 2026-12-25)
-  SHA-256: 8a3a702a240f343f3ab34e61c983629e28101d75d566ed8aa0f186fa7ddf1d27
+CAD.ELF  (portables Programm, 198568 Bytes, Stand 2026-12-26)
+  SHA-256: d0ce694fd36cd7ddac07b1642287eb7f56957c8015532ba0a296f55fe6c265ed
 
-EBENEN.ELF  (portables Programm, 200696 Bytes, Stand 2026-12-25)
-  SHA-256: 503b36f336a1d372c1b110179700732e08a5e2d253b503d04eed0b1e2d4bb0ba
+EBENEN.ELF  (portables Programm, 200784 Bytes, Stand 2026-12-26)
+  SHA-256: 0cd976a8d4d24f078c100f0f17cf68062553c4b619aadc7d05753f70437ddf65
 
-EMAIL.ELF  (portables Programm, 275720 Bytes, Stand 2026-12-25)
-  SHA-256: adfe8adf1b9aa1713b9d37b02d4661436a894407a792fa2c2c3de3d463ddd437
+EMAIL.ELF  (portables Programm, 275800 Bytes, Stand 2026-12-26)
+  SHA-256: 815a1d12fcd9799b1e86a50c8433d73176fdacbd4d5e2a27d0605156510432b2
 
-FAHRZEUG.ELF  (portables Programm, 145872 Bytes, Stand 2026-12-25)
-  SHA-256: d41f24c0d092da4a576c14696f84d81a7904e79b19d950b481766300af0744cd
+FAHRZEUG.ELF  (portables Programm, 145960 Bytes, Stand 2026-12-26)
+  SHA-256: 385b9e608e58eb900f74cb277788c97068953403f0772444bfe538cd7d9020b7
 
-FAHRZEUG.PKG  (Paket, 79892 Bytes, Stand 2026-12-25)
+FAHRZEUG.PKG  (Paket, 79969 Bytes, Stand 2026-12-26)
   Name: Fahrzeug 3D   Version: 1.0   Hersteller: Win95OS
   3D-Weichkoerper-Fahrphysik im Stil von BeamNG.drive
   Rechte: Keine (eigener Datenordner fuer Rekorde)
-  SHA-256: 560bcc5f092078acd03b1b08007f301e3bc0602b6ad73e6c8ae10862f215dc63
+  SHA-256: ff5caea497229c381d987b793fbe969e13b1613667eff5c753f9e9ec21d3fd6a
 
-FREECELL.ELF  (portables Programm, 106568 Bytes, Stand 2026-12-25)
-  SHA-256: b64d75d1b638e288185b82c3dfcfec259b733d417fe98d33b60794595a57af0a
+FREECELL.ELF  (portables Programm, 106648 Bytes, Stand 2026-12-26)
+  SHA-256: d2f456b9cee119430ac242f51129e03adc0a4b372c501e666b34fe3f50d56eb1
 
-GPEDIT.ELF  (portables Programm, 105624 Bytes, Stand 2026-12-25)
-  SHA-256: 59a3bcef359bf202e9e5f5e94d2c55db6e272f26af1a3ca97810395c6b94d09c
+GPEDIT.ELF  (portables Programm, 105704 Bytes, Stand 2026-12-26)
+  SHA-256: 265a4dd36d6eb92fcc5583b5273a1267beb694e0c2df32b7122c0e10b88b6a47
 
-HELLO.ELF  (portables Programm, 87032 Bytes, Stand 2026-12-25)
-  SHA-256: 231dc95249c3528ebcc369a9834778a9438d0ceb31401a28b753e85605f0251f
+HELLO.ELF  (portables Programm, 87112 Bytes, Stand 2026-12-26)
+  SHA-256: b491c040c1631db70aecf9018688d3b000aa519fa9a951ccb7b9bb882bd19e60
 
-HERZ.ELF  (portables Programm, 111224 Bytes, Stand 2026-12-25)
-  SHA-256: 21e935c5fde37ebcd4ed929d7a90f84db572fd74f6c9bd45e0edd7eee7fed6e1
+HERZ.ELF  (portables Programm, 111312 Bytes, Stand 2026-12-26)
+  SHA-256: 37f1effda77cab3097a479015f27a7aa2fc2cbba247f074936467da562248355
 
-HEX.ELF  (portables Programm, 119688 Bytes, Stand 2026-12-25)
-  SHA-256: 21f748e4fcee487640ad9e597165779c09837a74e3e34a18cfa289657d1b26f2
+HEX.ELF  (portables Programm, 119768 Bytes, Stand 2026-12-26)
+  SHA-256: e91fa0171b60150e4003092e93e4e299824118d51bf69295e115050c37113197
 
-KALENDER.ELF  (portables Programm, 110928 Bytes, Stand 2026-12-25)
-  SHA-256: b6a25111abee15ca1fef2524a36a656316bc42e58b57c0315eed7a97c5c033fa
+KALENDER.ELF  (portables Programm, 111016 Bytes, Stand 2026-12-26)
+  SHA-256: 9af7e5989c3e4a6f7a587d85d4aa823b180a0fed753cab4c245745372e91f44b
 
-KAMERA.ELF  (portables Programm, 159600 Bytes, Stand 2026-12-25)
-  SHA-256: f61c5f013cfd70857a5ad89f348e780782e05ac32b1054ef1d4b035f9266eab0
+KAMERA.ELF  (portables Programm, 159688 Bytes, Stand 2026-12-26)
+  SHA-256: c625c1e601e6cac27cf020e1248b528628e78125b887603b477ac7c0a888d5f3
 
-KOMMANDANT.ELF  (portables Programm, 168496 Bytes, Stand 2026-12-25)
-  SHA-256: 0ac1d4dc21595617a0b2d651b718e7c43bc5ba03335bce6df16af7aa55183ce2
+KOMMANDANT.ELF  (portables Programm, 168576 Bytes, Stand 2026-12-26)
+  SHA-256: 88985e4101df149c014aca613a110eeb05e1d1da04c38aaf91199bbf28414e40
 
-KONFERENZ.ELF  (portables Programm, 155192 Bytes, Stand 2026-12-25)
-  SHA-256: 56548874fcea4211e7de22d24b1a97007c2e086400c9559038df144c25a09834
+KONFERENZ.ELF  (portables Programm, 155272 Bytes, Stand 2026-12-26)
+  SHA-256: be550912c85871235bec421be2d4ef4aa294567fcee3f01005b5a39b4e2cb083
 
 LINUX.PKG  (Paket, 768897 Bytes, Stand 2026-12-25)
   Name: Linux-Schicht   Version: 1.0   Hersteller: Win95OS
@@ -81,74 +81,74 @@ LINUXTEST.PKG  (Paket, 1199700 Bytes, Stand 2026-12-25)
   Rechte: Dateien
   SHA-256: 71c7d14a94a7a5d58374d5191db54a0464ecc0bead0a62dec9929c184b60d3f6
 
-MCRUN.ELF  (portables Programm, 159128 Bytes, Stand 2026-12-25)
-  SHA-256: f4c328e7412396b00e957b6e4de8882c7701499508c148eae591332e2eccb065
+MCRUN.ELF  (portables Programm, 159208 Bytes, Stand 2026-12-26)
+  SHA-256: 8f7a39e3314b90b181570bf5e71b3a92ac05475967b513581b205a912b8e1669
 
-MINESWEEPER.ELF  (portables Programm, 102344 Bytes, Stand 2026-12-25)
-  SHA-256: 6cd8f4c18621d970a1b9d37304f4367d0a07b4a82ea12cdb712f3e518a9bf12b
+MINESWEEPER.ELF  (portables Programm, 102424 Bytes, Stand 2026-12-26)
+  SHA-256: a52caffb9b3b9c2e2996949d2bb768ab7c8047d76b68c2c133835aedee66220b
 
-MINIC.ELF  (portables Programm, 226048 Bytes, Stand 2026-12-25)
-  SHA-256: 481c8d45202f24931fa6d916c8cc0594d1f2e702fdccb96d0c07a0d611733487
+MINIC.ELF  (portables Programm, 226136 Bytes, Stand 2026-12-26)
+  SHA-256: 5e5ba24095115a9e4f224d54a01884171a6782b09ce60ff77ed8992d0a219393
 
-NOTEPAD.ELF  (portables Programm, 87408 Bytes, Stand 2026-12-25)
-  SHA-256: 873d5eae43dfeeede2a36db00875d71f90cdc25f9fc25068d663106691aba3c8
+NOTEPAD.ELF  (portables Programm, 87488 Bytes, Stand 2026-12-26)
+  SHA-256: a6680c7767f9e12c4fb935c2cc0b3209ff0037c2aadb6f3779d04770e747c764
 
-PDF.ELF  (portables Programm, 1241400 Bytes, Stand 2026-12-25)
-  SHA-256: 0a4252f5a562c42582e43a74c5b3025340d1e658748d5595733b3880d1056fb5
+PDF.ELF  (portables Programm, 1241480 Bytes, Stand 2026-12-26)
+  SHA-256: 771f1c5d1406a09d6f6fd8e5127fd0cca5169b6c95dcf35f02a2377d6c6ec34e
 
-PLOTTER.ELF  (portables Programm, 110208 Bytes, Stand 2026-12-25)
-  SHA-256: 9e091f711728ec7bbabf9aa240228afa2e2210deaf4b597a9d5c9d9f92f67034
+PLOTTER.ELF  (portables Programm, 110296 Bytes, Stand 2026-12-26)
+  SHA-256: 964d521d88aa6062f80be09d866ee3a2a14278b44258fe3e097ae6d3159ccf0b
 
-RECHNER.ELF  (portables Programm, 87448 Bytes, Stand 2026-12-25)
-  SHA-256: 5d74f1f54ec7c5c6209f36a017f1d99847c57f7b12bbc1e5f8d0dc5e3bcfb81c
+RECHNER.ELF  (portables Programm, 87536 Bytes, Stand 2026-12-26)
+  SHA-256: ed44db5183d3585c6c12ccd088abf540e70d0f0f2add0b87420f87a6f5b057f1
 
-REGEDIT.ELF  (portables Programm, 132888 Bytes, Stand 2026-12-25)
-  SHA-256: 603324bc0881f3d79b5efa5f33b51e0a594a6764ca0920f72631256b45ec376b
+REGEDIT.ELF  (portables Programm, 132968 Bytes, Stand 2026-12-26)
+  SHA-256: 7af204885f25eee4e270b3ff67171a994be7a4edb48885b08e36054e48e39d88
 
-REKORDER.ELF  (portables Programm, 106024 Bytes, Stand 2026-12-25)
-  SHA-256: 11ac2e869903c10cf19409778da1d47c42ed68442317959952fd5a99e994842e
+REKORDER.ELF  (portables Programm, 106112 Bytes, Stand 2026-12-26)
+  SHA-256: 6f256c10e6b0d012dbc3c8345f564d9407ce4f074c9fa7fe14d57e3caf999831
 
-REMOTE.PKG  (Paket, 54930 Bytes, Stand 2026-12-25)
+REMOTE.PKG  (Paket, 55012 Bytes, Stand 2026-12-26)
   Name: Remote Desktop   Version: 1.0   Hersteller: Win95OS
   Fernzugriff auf andere Rechner per VNC
   Rechte: Netzwerk, Dateien
-  SHA-256: 4afa1603f6a76efb8f8a63d16ad976f81ed5b38c2805d8981879279cd6a25b63
+  SHA-256: 47baf50660402e3c8e1a5e183b5c0a9b849f576b6bd65054356a2e1fb9d5eb74
 
-SCHACH.ELF  (portables Programm, 105928 Bytes, Stand 2026-12-25)
-  SHA-256: 06eefac112ba0def39d142531eea68ee16a24b627523a32603d7e88ad01b648f
+SCHACH.ELF  (portables Programm, 106008 Bytes, Stand 2026-12-26)
+  SHA-256: 685fbc3fb59dd556adfeac370c709cf545782b3b6329d540acf553c557ea3056
 
-SNAKE.ELF  (portables Programm, 92672 Bytes, Stand 2026-12-25)
-  SHA-256: f4987d634108ad09d9bb34bcf781d7d7dc8c2a5df0bc6b62fd25909a3c5156cf
+SNAKE.ELF  (portables Programm, 92760 Bytes, Stand 2026-12-26)
+  SHA-256: 8037e77034c388e7c5cea6ae1decf6d8ce067dfca3ea451e1721d0cc067d4593
 
-SOLITAIRE.ELF  (portables Programm, 102552 Bytes, Stand 2026-12-25)
-  SHA-256: 5a280b542e09e7547bb886a0b0c0ce8ac663b393b0b4fe40fc25bc3e2fb2de54
+SOLITAIRE.ELF  (portables Programm, 102640 Bytes, Stand 2026-12-26)
+  SHA-256: 0e903cc972471a78a5751e0f2d29a17ed8098a1d33ab9e8900f642da5494a99c
 
-SQUIRREL.ELF  (portables Programm, 162392 Bytes, Stand 2026-12-25)
-  SHA-256: 7ddc809de8fe827d5d96f788c9f308530e415f682c3751e9ed3bb71315cfbb5f
+SQUIRREL.ELF  (portables Programm, 162480 Bytes, Stand 2026-12-26)
+  SHA-256: eefc5d3e8943fdf7d39763a6ec5444e0dd6c2f33af36c7a274d54f6ba3c861a3
 
-SUDOKU.ELF  (portables Programm, 119664 Bytes, Stand 2026-12-25)
-  SHA-256: a28081ad5da3df6e60b58479d5fcaad2b0fcf36ff0983326067b235369c82691
+SUDOKU.ELF  (portables Programm, 119752 Bytes, Stand 2026-12-26)
+  SHA-256: 1a075cac31b4ef671618e8a941092f7d81d64e2c1a8e860210812afa2c5c74d9
 
-TABELLE.ELF  (portables Programm, 118896 Bytes, Stand 2026-12-25)
-  SHA-256: 1b617797d3e6bcae005a20f6e91769c0c88c626379d12672a4d80da1be2d72e4
+TABELLE.ELF  (portables Programm, 118984 Bytes, Stand 2026-12-26)
+  SHA-256: 51495bbe57df6dec517ac6b5707e1b5f7e8021a87e3a51207b80d37aa6dfcd33
 
-TETRIS.ELF  (portables Programm, 101096 Bytes, Stand 2026-12-25)
-  SHA-256: a472b2bea1ce8c4c0c90f977525bc58f941c65487b167eb5bac2d7c97022dda5
+TETRIS.ELF  (portables Programm, 101184 Bytes, Stand 2026-12-26)
+  SHA-256: b963aca4d3119c598f1c203c4aba419dc207412374817671e72b9b044ae3f45b
 
-TEXTVERARB.ELF  (portables Programm, 138736 Bytes, Stand 2026-12-25)
-  SHA-256: 451435d986746903a05bf85c8a9871cb5ea6f3601afed503512bfcc54b74b53d
+TEXTVERARB.ELF  (portables Programm, 138816 Bytes, Stand 2026-12-26)
+  SHA-256: 45c87f4549acfe8a7e222979c75581863843a8688878d4dae1d0e58a2bc9242b
 
-VIDEO.ELF  (portables Programm, 929352 Bytes, Stand 2026-12-25)
-  SHA-256: 4a036d657e0155036906ac281a875424eb171ccbbb273b12191ebe534a3fa7a9
+VIDEO.ELF  (portables Programm, 929440 Bytes, Stand 2026-12-26)
+  SHA-256: 66d4a8102816eb5f3b2c7f289ec3996f330b2ffb930f022ebf349936d7b488b8
 
-VM.PKG  (Paket, 304965 Bytes, Stand 2026-12-25)
+VM.PKG  (Paket, 305057 Bytes, Stand 2026-12-26)
   Name: Virtuelle Maschine   Version: 0.1   Hersteller: Win95OS
   Software-PC fuer DOS und Boot-Disketten (Real Mode)
   Rechte: Dateien
-  SHA-256: c09c3e32826f195389f7157f1943f253e9b6887fcd7aa0646f8f15adc1b5a6e9
+  SHA-256: ac48cc0b169da16703504e9fff94ecd6b0ae6e00fc1738371374b1f8fb61ce4b
 
-WIDGETTEST.ELF  (portables Programm, 87136 Bytes, Stand 2026-12-25)
-  SHA-256: b15f42606b9f0f62a82fe0ced29213dd73b2831d142641d367e6159daa8baa2d
+WIDGETTEST.ELF  (portables Programm, 87216 Bytes, Stand 2026-12-26)
+  SHA-256: 66bc50e32c12fedb2c215ec4bcdffd89983ccbf5a97aeab589d7d1e370efdd5d
 
 WINDOWS.PKG  (Paket, 24291 Bytes, Stand 2026-12-25)
   Name: Windows-Schicht   Version: 1.0   Hersteller: Win95OS
@@ -156,8 +156,8 @@ WINDOWS.PKG  (Paket, 24291 Bytes, Stand 2026-12-25)
   Rechte: Dateien, Netzwerk
   SHA-256: 76d2215b6926796b0629e8f8427b3d3af5f7b337985db1039634d844fa47cb5c
 
-WISSRECHNER.ELF  (portables Programm, 106080 Bytes, Stand 2026-12-25)
-  SHA-256: ee99027ac3bd2e2ed311ce2f86fbe5d6b081428ae34178fac0c19f563a44553f
+WISSRECHNER.ELF  (portables Programm, 106160 Bytes, Stand 2026-12-26)
+  SHA-256: d7781080d3c64e5596bb83a6a51768b945c2ebd3a144886bd93a44c94fb443d9
 
-ZEICHEN.ELF  (portables Programm, 96432 Bytes, Stand 2026-12-25)
-  SHA-256: 3c832b60d8365f180cd25ead9ea9b8286a3fe2fdd9c3741e55a39d6ddb646285
+ZEICHEN.ELF  (portables Programm, 96520 Bytes, Stand 2026-12-26)
+  SHA-256: 4e74a5056ced2d54874b486277829df03c13c0aac8ed0aa344240b6aa50bce3b
